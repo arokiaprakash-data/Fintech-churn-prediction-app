@@ -1,0 +1,107 @@
+{
+  "columns": [
+    "account_tenure_months",
+    "monthly_transactions",
+    "monthly_spend_inr",
+    "failed_payments_6m",
+    "support_tickets_6m",
+    "days_since_last_login",
+    "has_savings_goal",
+    "auto_save_enabled",
+    "spend_to_income",
+    "is_inactive_30d",
+    "employment_type",
+    "app_plan",
+    "risk_segment",
+    "tenure_band"
+  ],
+  "numeric": {
+    "account_tenure_months": {
+      "min": 1.0,
+      "max": 72.0,
+      "median": 37.0,
+      "is_int": true
+    },
+    "monthly_transactions": {
+      "min": 0.0,
+      "max": 29.0,
+      "median": 7.0,
+      "is_int": true
+    },
+    "monthly_spend_inr": {
+      "min": 226.7796,
+      "max": 1969.139199999997,
+      "median": 707.52,
+      "is_int": false
+    },
+    "failed_payments_6m": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "support_tickets_6m": {
+      "min": 0.0,
+      "max": 8.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "days_since_last_login": {
+      "min": 0.0,
+      "max": 365.0,
+      "median": 9.0,
+      "is_int": true
+    },
+    "has_savings_goal": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "auto_save_enabled": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "is_int": true
+    },
+    "spend_to_income": {
+      "min": 0.014,
+      "max": 1.629,
+      "median": 0.165,
+      "is_int": false
+    },
+    "is_inactive_30d": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "is_int": true
+    }
+  },
+  "categorical": {
+    "employment_type": [
+      "GIG/CONTRACT",
+      "SALARIED",
+      "SELF-EMPLOYED",
+      "STUDENT",
+      "UNEMPLOYED",
+      "Unknown"
+    ],
+    "app_plan": [
+      "BASIC",
+      "PLUS",
+      "PREMIUM",
+      "Unknown"
+    ],
+    "risk_segment": [
+      "HIGH",
+      "LOW",
+      "MEDIUM"
+    ],
+    "tenure_band": [
+      "0-1y",
+      "1-2y",
+      "2-4y",
+      "4-6y"
+    ]
+  }
+}
