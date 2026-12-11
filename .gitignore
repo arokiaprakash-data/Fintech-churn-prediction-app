@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+churn_scored.csv
+fintech_savings_dormancy_raw_dataset*.csv
+fintech_savings_dormancy_cleaned*.csv
